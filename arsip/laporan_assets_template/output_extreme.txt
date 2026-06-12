@@ -1,0 +1,216 @@
+
+====================================
+ SISTEM PESANAN KASIR KE DAPUR
+====================================
+1. Masuk sebagai Kasir
+2. Masuk sebagai Koki
+3. Keluar
+Pilih menu: 
+========== MENU KASIR ==========
+1. Lihat Daftar Menu
+2. Buat Pesanan Baru
+3. Tambah Item ke Pesanan
+4. Lihat Pesanan Saat Ini
+5. Kirim Pesanan ke Dapur
+6. Batalkan Pesanan Terakhir
+7. Lihat Pesanan yang Sudah Dikirim
+8. Keluar
+Pilih menu: Masukkan nama pelanggan / nomor meja: Pesanan #001 berhasil dibuat.
+
+========== MENU KASIR ==========
+1. Lihat Daftar Menu
+2. Buat Pesanan Baru
+3. Tambah Item ke Pesanan
+4. Lihat Pesanan Saat Ini
+5. Kirim Pesanan ke Dapur
+6. Batalkan Pesanan Terakhir
+7. Lihat Pesanan yang Sudah Dikirim
+8. Keluar
+Pilih menu: 
+========== DAFTAR MENU ==========
+[1] Mie Ayam         - Makanan
+[2] Bakso            - Makanan
+[3] Nasi Goreng      - Makanan
+[4] Es Teh           - Minuman
+[5] Es Jeruk         - Minuman
+[6] Kopi             - Minuman
+[7] Roti Bakar       - Dessert
+[8] Puding           - Dessert
+
+Masukkan ID menu: Jumlah pesanan: Catatan khusus (boleh kosong): Item berhasil ditambahkan ke pesanan.
+Tambah jenis menu lagi? (y/n): 
+========== DAFTAR MENU ==========
+[1] Mie Ayam         - Makanan
+[2] Bakso            - Makanan
+[3] Nasi Goreng      - Makanan
+[4] Es Teh           - Minuman
+[5] Es Jeruk         - Minuman
+[6] Kopi             - Minuman
+[7] Roti Bakar       - Dessert
+[8] Puding           - Dessert
+
+Masukkan ID menu: Jumlah pesanan: Catatan khusus (boleh kosong): Item berhasil ditambahkan ke pesanan.
+Tambah jenis menu lagi? (y/n): 
+========== DAFTAR MENU ==========
+[1] Mie Ayam         - Makanan
+[2] Bakso            - Makanan
+[3] Nasi Goreng      - Makanan
+[4] Es Teh           - Minuman
+[5] Es Jeruk         - Minuman
+[6] Kopi             - Minuman
+[7] Roti Bakar       - Dessert
+[8] Puding           - Dessert
+
+Masukkan ID menu: Jumlah pesanan: Catatan khusus (boleh kosong): Item berhasil ditambahkan ke pesanan.
+Tambah jenis menu lagi? (y/n): 
+========== DAFTAR MENU ==========
+[1] Mie Ayam         - Makanan
+[2] Bakso            - Makanan
+[3] Nasi Goreng      - Makanan
+[4] Es Teh           - Minuman
+[5] Es Jeruk         - Minuman
+[6] Kopi             - Minuman
+[7] Roti Bakar       - Dessert
+[8] Puding           - Dessert
+
+Masukkan ID menu: Jumlah pesanan: Catatan khusus (boleh kosong): Item berhasil ditambahkan ke pesanan.
+Tambah jenis menu lagi? (y/n): 
+========== DAFTAR MENU ==========
+[1] Mie Ayam         - Makanan
+[2] Bakso            - Makanan
+[3] Nasi Goreng      - Makanan
+[4] Es Teh           - Minuman
+[5] Es Jeruk         - Minuman
+[6] Kopi             - Minuman
+[7] Roti Bakar       - Dessert
+[8] Puding           - Dessert
+
+Masukkan ID menu: Jumlah pesanan: Catatan khusus (boleh kosong): Item berhasil ditambahkan ke pesanan.
+Tambah jenis menu lagi? (y/n): 
+========== DAFTAR MENU ==========
+[1] Mie Ayam         - Makanan
+[2] Bakso            - Makanan
+[3] Nasi Goreng      - Makanan
+[4] Es Teh           - Minuman
+[5] Es Jeruk         - Minuman
+[6] Kopi             - Minuman
+[7] Roti Bakar       - Dessert
+[8] Puding           - Dessert
+
+Masukkan ID menu: Jumlah pesanan: Catatan khusus (boleh kosong): Item berhasil ditambahkan ke pesanan.
+Tambah jenis menu lagi? (y/n): 
+========== DAFTAR MENU ==========
+[1] Mie Ayam         - Makanan
+[2] Bakso            - Makanan
+[3] Nasi Goreng      - Makanan
+[4] Es Teh           - Minuman
+[5] Es Jeruk         - Minuman
+[6] Kopi             - Minuman
+[7] Roti Bakar       - Dessert
+[8] Puding           - Dessert
+
+Masukkan ID menu: Jumlah pesanan: Catatan khusus (boleh kosong): Item berhasil ditambahkan ke pesanan.
+Tambah jenis menu lagi? (y/n): 
+========== DAFTAR MENU ==========
+[1] Mie Ayam         - Makanan
+[2] Bakso            - Makanan
+[3] Nasi Goreng      - Makanan
+[4] Es Teh           - Minuman
+[5] Es Jeruk         - Minuman
+[6] Kopi             - Minuman
+[7] Roti Bakar       - Dessert
+[8] Puding           - Dessert
+
+Masukkan ID menu: Jumlah pesanan: Catatan khusus (boleh kosong): Item berhasil ditambahkan ke pesanan.
+Tambah jenis menu lagi? (y/n): 
+========== MENU KASIR ==========
+1. Lihat Daftar Menu
+2. Buat Pesanan Baru
+3. Tambah Item ke Pesanan
+4. Lihat Pesanan Saat Ini
+5. Kirim Pesanan ke Dapur
+6. Batalkan Pesanan Terakhir
+7. Lihat Pesanan yang Sudah Dikirim
+8. Keluar
+Pilih menu: 
+====================================
+PESANAN #001
+Pelanggan/Meja : Meja 99
+Status         : Menunggu
+====================================
+Daftar Menu:
+1. Mie Ayam x100
+   Catatan: Pesanan jumlah besar
+2. Bakso x80
+   Catatan: Untuk rombongan
+3. Nasi Goreng x75
+   Catatan: Tanpa kecap
+4. Es Teh x120
+   Catatan: Es normal
+5. Es Jeruk x90
+   Catatan: Jeruk banyak
+6. Kopi x60
+   Catatan: Panas
+7. Roti Bakar x45
+   Catatan: Potong kecil
+8. Puding x30
+   Catatan: Porsi kecil
+
+========== MENU KASIR ==========
+1. Lihat Daftar Menu
+2. Buat Pesanan Baru
+3. Tambah Item ke Pesanan
+4. Lihat Pesanan Saat Ini
+5. Kirim Pesanan ke Dapur
+6. Batalkan Pesanan Terakhir
+7. Lihat Pesanan yang Sudah Dikirim
+8. Keluar
+Pilih menu: Pesanan #001 berhasil dikirim ke dapur. Status: Menunggu
+
+========== MENU KASIR ==========
+1. Lihat Daftar Menu
+2. Buat Pesanan Baru
+3. Tambah Item ke Pesanan
+4. Lihat Pesanan Saat Ini
+5. Kirim Pesanan ke Dapur
+6. Batalkan Pesanan Terakhir
+7. Lihat Pesanan yang Sudah Dikirim
+8. Keluar
+Pilih menu: 
+========== ANTREAN DAPUR ==========
+Pesanan #001 - Meja 99 - Menunggu
+Detail item:
+  1. Mie Ayam x100
+     Catatan: Pesanan jumlah besar
+  2. Bakso x80
+     Catatan: Untuk rombongan
+  3. Nasi Goreng x75
+     Catatan: Tanpa kecap
+  4. Es Teh x120
+     Catatan: Es normal
+  5. Es Jeruk x90
+     Catatan: Jeruk banyak
+  6. Kopi x60
+     Catatan: Panas
+  7. Roti Bakar x45
+     Catatan: Potong kecil
+  8. Puding x30
+     Catatan: Porsi kecil
+
+========== MENU KASIR ==========
+1. Lihat Daftar Menu
+2. Buat Pesanan Baru
+3. Tambah Item ke Pesanan
+4. Lihat Pesanan Saat Ini
+5. Kirim Pesanan ke Dapur
+6. Batalkan Pesanan Terakhir
+7. Lihat Pesanan yang Sudah Dikirim
+8. Keluar
+Pilih menu: 
+====================================
+ SISTEM PESANAN KASIR KE DAPUR
+====================================
+1. Masuk sebagai Kasir
+2. Masuk sebagai Koki
+3. Keluar
+Pilih menu: Program selesai.

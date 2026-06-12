@@ -1,0 +1,266 @@
+
+====================================
+ SISTEM PESANAN KASIR KE DAPUR
+====================================
+1. Masuk sebagai Kasir
+2. Masuk sebagai Koki
+3. Keluar
+Pilih menu: 
+========== MENU KASIR ==========
+1. Lihat Daftar Menu
+2. Buat Pesanan Baru
+3. Tambah Item ke Pesanan
+4. Lihat Pesanan Saat Ini
+5. Kirim Pesanan ke Dapur
+6. Batalkan Pesanan Terakhir
+7. Lihat Pesanan yang Sudah Dikirim
+8. Keluar
+Pilih menu: 
+========== DAFTAR MENU ==========
+[1] Mie Ayam         - Makanan
+[2] Bakso            - Makanan
+[3] Nasi Goreng      - Makanan
+[4] Es Teh           - Minuman
+[5] Es Jeruk         - Minuman
+[6] Kopi             - Minuman
+[7] Roti Bakar       - Dessert
+[8] Puding           - Dessert
+
+========== TREE KATEGORI MENU ==========
+Dessert
+  - [7] Roti Bakar
+  - [8] Puding
+Makanan
+  - [1] Mie Ayam
+  - [2] Bakso
+  - [3] Nasi Goreng
+Minuman
+  - [4] Es Teh
+  - [5] Es Jeruk
+  - [6] Kopi
+
+========== MENU KASIR ==========
+1. Lihat Daftar Menu
+2. Buat Pesanan Baru
+3. Tambah Item ke Pesanan
+4. Lihat Pesanan Saat Ini
+5. Kirim Pesanan ke Dapur
+6. Batalkan Pesanan Terakhir
+7. Lihat Pesanan yang Sudah Dikirim
+8. Keluar
+Pilih menu: Masukkan nama pelanggan / nomor meja: Pesanan #001 berhasil dibuat.
+
+========== MENU KASIR ==========
+1. Lihat Daftar Menu
+2. Buat Pesanan Baru
+3. Tambah Item ke Pesanan
+4. Lihat Pesanan Saat Ini
+5. Kirim Pesanan ke Dapur
+6. Batalkan Pesanan Terakhir
+7. Lihat Pesanan yang Sudah Dikirim
+8. Keluar
+Pilih menu: 
+========== DAFTAR MENU ==========
+[1] Mie Ayam         - Makanan
+[2] Bakso            - Makanan
+[3] Nasi Goreng      - Makanan
+[4] Es Teh           - Minuman
+[5] Es Jeruk         - Minuman
+[6] Kopi             - Minuman
+[7] Roti Bakar       - Dessert
+[8] Puding           - Dessert
+
+Masukkan ID menu: Jumlah pesanan: Catatan khusus (boleh kosong): Item berhasil ditambahkan ke pesanan.
+Tambah jenis menu lagi? (y/n): 
+========== DAFTAR MENU ==========
+[1] Mie Ayam         - Makanan
+[2] Bakso            - Makanan
+[3] Nasi Goreng      - Makanan
+[4] Es Teh           - Minuman
+[5] Es Jeruk         - Minuman
+[6] Kopi             - Minuman
+[7] Roti Bakar       - Dessert
+[8] Puding           - Dessert
+
+Masukkan ID menu: Jumlah pesanan: Catatan khusus (boleh kosong): Item berhasil ditambahkan ke pesanan.
+Tambah jenis menu lagi? (y/n): 
+========== MENU KASIR ==========
+1. Lihat Daftar Menu
+2. Buat Pesanan Baru
+3. Tambah Item ke Pesanan
+4. Lihat Pesanan Saat Ini
+5. Kirim Pesanan ke Dapur
+6. Batalkan Pesanan Terakhir
+7. Lihat Pesanan yang Sudah Dikirim
+8. Keluar
+Pilih menu: 
+====================================
+PESANAN #001
+Pelanggan/Meja : Meja 4
+Status         : Menunggu
+====================================
+Daftar Menu:
+1. Mie Ayam x2
+   Catatan: Tidak pedas
+2. Es Teh x2
+   Catatan: Es sedikit
+
+========== MENU KASIR ==========
+1. Lihat Daftar Menu
+2. Buat Pesanan Baru
+3. Tambah Item ke Pesanan
+4. Lihat Pesanan Saat Ini
+5. Kirim Pesanan ke Dapur
+6. Batalkan Pesanan Terakhir
+7. Lihat Pesanan yang Sudah Dikirim
+8. Keluar
+Pilih menu: Pesanan #001 berhasil dikirim ke dapur. Status: Menunggu
+
+========== MENU KASIR ==========
+1. Lihat Daftar Menu
+2. Buat Pesanan Baru
+3. Tambah Item ke Pesanan
+4. Lihat Pesanan Saat Ini
+5. Kirim Pesanan ke Dapur
+6. Batalkan Pesanan Terakhir
+7. Lihat Pesanan yang Sudah Dikirim
+8. Keluar
+Pilih menu: 
+========== ANTREAN DAPUR ==========
+Pesanan #001 - Meja 4 - Menunggu
+Detail item:
+  1. Mie Ayam x2
+     Catatan: Tidak pedas
+  2. Es Teh x2
+     Catatan: Es sedikit
+
+========== MENU KASIR ==========
+1. Lihat Daftar Menu
+2. Buat Pesanan Baru
+3. Tambah Item ke Pesanan
+4. Lihat Pesanan Saat Ini
+5. Kirim Pesanan ke Dapur
+6. Batalkan Pesanan Terakhir
+7. Lihat Pesanan yang Sudah Dikirim
+8. Keluar
+Pilih menu: 
+====================================
+ SISTEM PESANAN KASIR KE DAPUR
+====================================
+1. Masuk sebagai Kasir
+2. Masuk sebagai Koki
+3. Keluar
+Pilih menu: 
+========== SISTEM DAPUR ==========
+1. Lihat Antrean Pesanan
+2. Proses Pesanan Berikutnya
+3. Lihat Pesanan yang Sedang Diproses
+4. Tandai Pesanan Selesai
+5. Lihat Riwayat Pesanan
+6. Keluar
+Pilih menu: 
+========== ANTREAN DAPUR ==========
+Pesanan #001 - Meja 4 - Menunggu
+Detail item:
+  1. Mie Ayam x2
+     Catatan: Tidak pedas
+  2. Es Teh x2
+     Catatan: Es sedikit
+
+========== SISTEM DAPUR ==========
+1. Lihat Antrean Pesanan
+2. Proses Pesanan Berikutnya
+3. Lihat Pesanan yang Sedang Diproses
+4. Tandai Pesanan Selesai
+5. Lihat Riwayat Pesanan
+6. Keluar
+Pilih menu: Pesanan #001 sedang diproses.
+
+====================================
+PESANAN #001
+Pelanggan/Meja : Meja 4
+Status         : Diproses
+====================================
+Daftar Menu:
+1. Mie Ayam x2
+   Catatan: Tidak pedas
+2. Es Teh x2
+   Catatan: Es sedikit
+
+========== SISTEM DAPUR ==========
+1. Lihat Antrean Pesanan
+2. Proses Pesanan Berikutnya
+3. Lihat Pesanan yang Sedang Diproses
+4. Tandai Pesanan Selesai
+5. Lihat Riwayat Pesanan
+6. Keluar
+Pilih menu: 
+========== PESANAN AKTIF ==========
+1. Tampil maju
+2. Tampil mundur
+3. Cari detail berdasarkan nomor pesanan
+4. Kembali
+Pilih menu: 
+========== PESANAN AKTIF (MAJU) ==========
+< Pesanan #001 - Meja 4 - Diproses >
+
+========== PESANAN AKTIF ==========
+1. Tampil maju
+2. Tampil mundur
+3. Cari detail berdasarkan nomor pesanan
+4. Kembali
+Pilih menu: Masukkan nomor pesanan: 
+====================================
+PESANAN #001
+Pelanggan/Meja : Meja 4
+Status         : Diproses
+====================================
+Daftar Menu:
+1. Mie Ayam x2
+   Catatan: Tidak pedas
+2. Es Teh x2
+   Catatan: Es sedikit
+
+========== PESANAN AKTIF ==========
+1. Tampil maju
+2. Tampil mundur
+3. Cari detail berdasarkan nomor pesanan
+4. Kembali
+Pilih menu: 
+========== SISTEM DAPUR ==========
+1. Lihat Antrean Pesanan
+2. Proses Pesanan Berikutnya
+3. Lihat Pesanan yang Sedang Diproses
+4. Tandai Pesanan Selesai
+5. Lihat Riwayat Pesanan
+6. Keluar
+Pilih menu: Masukkan nomor pesanan yang selesai: Pesanan #001 selesai dan masuk ke riwayat.
+
+========== SISTEM DAPUR ==========
+1. Lihat Antrean Pesanan
+2. Proses Pesanan Berikutnya
+3. Lihat Pesanan yang Sedang Diproses
+4. Tandai Pesanan Selesai
+5. Lihat Riwayat Pesanan
+6. Keluar
+Pilih menu: 
+========== RIWAYAT PESANAN SELESAI ==========
+Pesanan #001 - Meja 4 - Selesai
+
+Pesanan selesai terakhir: #001 - Meja 4
+
+========== SISTEM DAPUR ==========
+1. Lihat Antrean Pesanan
+2. Proses Pesanan Berikutnya
+3. Lihat Pesanan yang Sedang Diproses
+4. Tandai Pesanan Selesai
+5. Lihat Riwayat Pesanan
+6. Keluar
+Pilih menu: 
+====================================
+ SISTEM PESANAN KASIR KE DAPUR
+====================================
+1. Masuk sebagai Kasir
+2. Masuk sebagai Koki
+3. Keluar
+Pilih menu: Program selesai.

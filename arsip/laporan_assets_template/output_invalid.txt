@@ -1,0 +1,175 @@
+
+====================================
+ SISTEM PESANAN KASIR KE DAPUR
+====================================
+1. Masuk sebagai Kasir
+2. Masuk sebagai Koki
+3. Keluar
+Pilih menu: Input harus berupa angka.
+Pilih menu: Pilihan tidak valid.
+
+====================================
+ SISTEM PESANAN KASIR KE DAPUR
+====================================
+1. Masuk sebagai Kasir
+2. Masuk sebagai Koki
+3. Keluar
+Pilih menu: 
+========== SISTEM DAPUR ==========
+1. Lihat Antrean Pesanan
+2. Proses Pesanan Berikutnya
+3. Lihat Pesanan yang Sedang Diproses
+4. Tandai Pesanan Selesai
+5. Lihat Riwayat Pesanan
+6. Keluar
+Pilih menu: Antrean dapur kosong. Buat dan kirim pesanan dari menu Kasir terlebih dahulu.
+
+========== SISTEM DAPUR ==========
+1. Lihat Antrean Pesanan
+2. Proses Pesanan Berikutnya
+3. Lihat Pesanan yang Sedang Diproses
+4. Tandai Pesanan Selesai
+5. Lihat Riwayat Pesanan
+6. Keluar
+Pilih menu: Tidak ada antrean pesanan. Buat dan kirim pesanan dari menu Kasir terlebih dahulu.
+
+========== SISTEM DAPUR ==========
+1. Lihat Antrean Pesanan
+2. Proses Pesanan Berikutnya
+3. Lihat Pesanan yang Sedang Diproses
+4. Tandai Pesanan Selesai
+5. Lihat Riwayat Pesanan
+6. Keluar
+Pilih menu: Masukkan nomor pesanan yang selesai: Pesanan aktif tidak ditemukan.
+
+========== SISTEM DAPUR ==========
+1. Lihat Antrean Pesanan
+2. Proses Pesanan Berikutnya
+3. Lihat Pesanan yang Sedang Diproses
+4. Tandai Pesanan Selesai
+5. Lihat Riwayat Pesanan
+6. Keluar
+Pilih menu: Riwayat pesanan selesai masih kosong.
+
+========== SISTEM DAPUR ==========
+1. Lihat Antrean Pesanan
+2. Proses Pesanan Berikutnya
+3. Lihat Pesanan yang Sedang Diproses
+4. Tandai Pesanan Selesai
+5. Lihat Riwayat Pesanan
+6. Keluar
+Pilih menu: 
+====================================
+ SISTEM PESANAN KASIR KE DAPUR
+====================================
+1. Masuk sebagai Kasir
+2. Masuk sebagai Koki
+3. Keluar
+Pilih menu: 
+========== MENU KASIR ==========
+1. Lihat Daftar Menu
+2. Buat Pesanan Baru
+3. Tambah Item ke Pesanan
+4. Lihat Pesanan Saat Ini
+5. Kirim Pesanan ke Dapur
+6. Batalkan Pesanan Terakhir
+7. Lihat Pesanan yang Sudah Dikirim
+8. Keluar
+Pilih menu: Pesanan belum memiliki item, tidak bisa dikirim ke dapur.
+
+========== MENU KASIR ==========
+1. Lihat Daftar Menu
+2. Buat Pesanan Baru
+3. Tambah Item ke Pesanan
+4. Lihat Pesanan Saat Ini
+5. Kirim Pesanan ke Dapur
+6. Batalkan Pesanan Terakhir
+7. Lihat Pesanan yang Sudah Dikirim
+8. Keluar
+Pilih menu: Belum ada pesanan saat ini. Buat pesanan baru terlebih dahulu.
+
+========== MENU KASIR ==========
+1. Lihat Daftar Menu
+2. Buat Pesanan Baru
+3. Tambah Item ke Pesanan
+4. Lihat Pesanan Saat Ini
+5. Kirim Pesanan ke Dapur
+6. Batalkan Pesanan Terakhir
+7. Lihat Pesanan yang Sudah Dikirim
+8. Keluar
+Pilih menu: Masukkan nama pelanggan / nomor meja: Pesanan #001 berhasil dibuat.
+
+========== MENU KASIR ==========
+1. Lihat Daftar Menu
+2. Buat Pesanan Baru
+3. Tambah Item ke Pesanan
+4. Lihat Pesanan Saat Ini
+5. Kirim Pesanan ke Dapur
+6. Batalkan Pesanan Terakhir
+7. Lihat Pesanan yang Sudah Dikirim
+8. Keluar
+Pilih menu: 
+========== DAFTAR MENU ==========
+[1] Mie Ayam         - Makanan
+[2] Bakso            - Makanan
+[3] Nasi Goreng      - Makanan
+[4] Es Teh           - Minuman
+[5] Es Jeruk         - Minuman
+[6] Kopi             - Minuman
+[7] Roti Bakar       - Dessert
+[8] Puding           - Dessert
+
+Masukkan ID menu: Menu dengan ID tersebut tidak ditemukan.
+Tambah jenis menu lagi? (y/n): 
+========== MENU KASIR ==========
+1. Lihat Daftar Menu
+2. Buat Pesanan Baru
+3. Tambah Item ke Pesanan
+4. Lihat Pesanan Saat Ini
+5. Kirim Pesanan ke Dapur
+6. Batalkan Pesanan Terakhir
+7. Lihat Pesanan yang Sudah Dikirim
+8. Keluar
+Pilih menu: 
+========== DAFTAR MENU ==========
+[1] Mie Ayam         - Makanan
+[2] Bakso            - Makanan
+[3] Nasi Goreng      - Makanan
+[4] Es Teh           - Minuman
+[5] Es Jeruk         - Minuman
+[6] Kopi             - Minuman
+[7] Roti Bakar       - Dessert
+[8] Puding           - Dessert
+
+Masukkan ID menu: Jumlah pesanan: Input harus berupa angka minimal 1.
+Jumlah pesanan: Input harus berupa angka minimal 1.
+Jumlah pesanan: Catatan khusus (boleh kosong): Item berhasil ditambahkan ke pesanan.
+Tambah jenis menu lagi? (y/n): 
+========== MENU KASIR ==========
+1. Lihat Daftar Menu
+2. Buat Pesanan Baru
+3. Tambah Item ke Pesanan
+4. Lihat Pesanan Saat Ini
+5. Kirim Pesanan ke Dapur
+6. Batalkan Pesanan Terakhir
+7. Lihat Pesanan yang Sudah Dikirim
+8. Keluar
+Pilih menu: Pesanan #001 berhasil dikirim ke dapur. Status: Menunggu
+
+========== MENU KASIR ==========
+1. Lihat Daftar Menu
+2. Buat Pesanan Baru
+3. Tambah Item ke Pesanan
+4. Lihat Pesanan Saat Ini
+5. Kirim Pesanan ke Dapur
+6. Batalkan Pesanan Terakhir
+7. Lihat Pesanan yang Sudah Dikirim
+8. Keluar
+Pilih menu: 
+====================================
+ SISTEM PESANAN KASIR KE DAPUR
+====================================
+1. Masuk sebagai Kasir
+2. Masuk sebagai Koki
+3. Keluar
+Pilih menu: Program selesai.
